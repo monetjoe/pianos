@@ -3,7 +3,7 @@ name: auto-sync
 on:
   push:
     branches:
-      - app
+      - main
 
   schedule:
     - cron: "0 13 * * *"
