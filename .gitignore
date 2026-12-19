@@ -1,12 +1,5 @@
-dataset/*
-*__pycache__*
-model/*
-data/*
-logs/*
-test/*
-.vscode/*
-debug.log
-results/*
-test.py
-output/*
+*.pt
+__pycache__/*
+tmp/*
+flagged/*
 test.*
